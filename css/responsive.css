@@ -1,0 +1,293 @@
+@media screen and (max-width: 1199px) {
+  .section1,
+  .section2,
+  .section3,
+  .section4,
+  .overlays {
+    min-width: 980px; }
+
+  .section1 .container h1,
+  .section6 .container h1 {
+    font-size: 70px; }
+  .section1 .container .caption,
+  .section6 .container .caption {
+    font-size: 46px; }
+
+  .section2 .container2 h2,
+  .section7 .container7 h2 {
+    font-size: 52px; }
+  .section2 .container2 .items .item1,
+  .section2 .container2 .items .item2,
+  .section2 .container2 .items .item3,
+  .section7 .container7 .items .item1,
+  .section7 .container7 .items .item2,
+  .section7 .container7 .items .item3 {
+    width: 23.3%;
+    margin: 0px 58px; }
+    .section2 .container2 .items .item1::before,
+    .section2 .container2 .items .item2::before,
+    .section2 .container2 .items .item3::before,
+    .section7 .container7 .items .item1::before,
+    .section7 .container7 .items .item2::before,
+    .section7 .container7 .items .item3::before {
+      left: 140px; }
+    .section2 .container2 .items .item1::after,
+    .section2 .container2 .items .item2::after,
+    .section2 .container2 .items .item3::after,
+    .section7 .container7 .items .item1::after,
+    .section7 .container7 .items .item2::after,
+    .section7 .container7 .items .item3::after {
+      left: 119px; }
+    .section2 .container2 .items .item1 .description,
+    .section2 .container2 .items .item2 .description,
+    .section2 .container2 .items .item3 .description,
+    .section7 .container7 .items .item1 .description,
+    .section7 .container7 .items .item2 .description,
+    .section7 .container7 .items .item3 .description {
+      font-size: 14px; }
+
+  .section3 .container3 .skills .row1 .skill,
+  .section3 .container3 .skills .row2 .skill {
+    margin: 64px 13px 95px 0px; }
+    .section3 .container3 .skills .row1 .skill .description,
+    .section3 .container3 .skills .row2 .skill .description {
+      padding: 0px 42px; }
+
+  .section4 .container4 .items .caption,
+  .section8 .container4 .items .caption {
+    font-size: 11px;
+    line-height: 26px;
+    margin: 20px 0px 16px 0px; }
+  .section4 .container4 .items .button,
+  .section8 .container4 .items .button {
+    width: 169px; }
+    .section4 .container4 .items .button a,
+    .section8 .container4 .items .button a {
+      font-size: 17px; }
+
+  .overlays .image .img1 {
+    max-height: 231px; }
+
+  .section7 .container7 table tr td .heading {
+    font-size: 24px; }
+  .section7 .container7 table tr td .content {
+    font-size: 12px;
+    line-height: 24px; }
+
+  .section9 .container9 h2 {
+    font-size: 52px; }
+  .section9 .container9 .items .item img {
+    object-fit: cover;
+    height: 234px;
+    width: 298px; }
+
+  .container10 h2 {
+    font-size: 50px; }
+  .container10 .items .left textarea,
+  .container10 .items .left input {
+    display: inline-block;
+    padding: 10px 0px 10px 10px;
+    width: 549px; }
+  .container10 .items .right .description {
+    line-height: 36px; }
+  .container10 .items .right .contact a {
+    padding-top: 15px; }
+
+  .container11 .items .left img {
+    width: 489px;
+    height: 356px; }
+  .container11 .items .right .description {
+    font-size: 30px; }
+  .container11 .items .right .content {
+    line-height: 22px;
+    margin-top: 33px; }
+  .container11 .content {
+    line-height: 22px;
+    margin-top: 33px; }
+  .container11 .italic {
+    font-size: 15px;
+    line-height: 29px; }
+  .container11 .inputs input {
+    width: 476px; }
+  .container11 textarea {
+    width: 980px; } }
+@media screen and (max-width: 979px) {
+  .section1,
+  .section2,
+  .section3,
+  .section4,
+  .overlays {
+    min-width: 797px; }
+
+  .section1 header,
+  .section6 header {
+    padding: 35px 50px 35px 55px; }
+  .section1 .container h1,
+  .section6 .container h1 {
+    font-size: 49px; }
+  .section1 .container .caption,
+  .section6 .container .caption {
+    font-size: 32px; }
+  .section1 .container .labels .label1,
+  .section1 .container .labels .label2,
+  .section1 .container .labels .label3,
+  .section6 .container .labels .label1,
+  .section6 .container .labels .label2,
+  .section6 .container .labels .label3 {
+    padding: 31px 30px 39px 55px; }
+    .section1 .container .labels .label1 .labelh,
+    .section1 .container .labels .label2 .labelh,
+    .section1 .container .labels .label3 .labelh,
+    .section6 .container .labels .label1 .labelh,
+    .section6 .container .labels .label2 .labelh,
+    .section6 .container .labels .label3 .labelh {
+      font-size: 20px;
+      padding: 16px 0px 20px 0px; }
+    .section1 .container .labels .label1 .labelc,
+    .section1 .container .labels .label2 .labelc,
+    .section1 .container .labels .label3 .labelc,
+    .section6 .container .labels .label1 .labelc,
+    .section6 .container .labels .label2 .labelc,
+    .section6 .container .labels .label3 .labelc {
+      font-size: 11px;
+      line-height: 18px;
+      letter-spacing: 1px; }
+
+  .section2 .container2 h2,
+  .section7 .container7 h2 {
+    font-size: 38px; }
+  .section2 .container2 .caption,
+  .section7 .container7 .caption {
+    font-size: 32px; }
+  .section2 .container2 .items .item1,
+  .section2 .container2 .items .item2,
+  .section2 .container2 .items .item3,
+  .section7 .container7 .items .item1,
+  .section7 .container7 .items .item2,
+  .section7 .container7 .items .item3 {
+    width: 23.3%;
+    margin: 0px 47px;
+    padding: 42px 0px 14px 0px; }
+    .section2 .container2 .items .item1::before,
+    .section2 .container2 .items .item2::before,
+    .section2 .container2 .items .item3::before,
+    .section7 .container7 .items .item1::before,
+    .section7 .container7 .items .item2::before,
+    .section7 .container7 .items .item3::before {
+      left: 109px;
+      border-width: 16px;
+      top: -17px; }
+    .section2 .container2 .items .item1::after,
+    .section2 .container2 .items .item2::after,
+    .section2 .container2 .items .item3::after,
+    .section7 .container7 .items .item1::after,
+    .section7 .container7 .items .item2::after,
+    .section7 .container7 .items .item3::after {
+      left: 93px;
+      border-width: 16px;
+      top: -17px; }
+    .section2 .container2 .items .item1 .heading,
+    .section2 .container2 .items .item2 .heading,
+    .section2 .container2 .items .item3 .heading,
+    .section7 .container7 .items .item1 .heading,
+    .section7 .container7 .items .item2 .heading,
+    .section7 .container7 .items .item3 .heading {
+      font-size: 20px;
+      padding-bottom: 34px; }
+    .section2 .container2 .items .item1 .description,
+    .section2 .container2 .items .item2 .description,
+    .section2 .container2 .items .item3 .description,
+    .section7 .container7 .items .item1 .description,
+    .section7 .container7 .items .item2 .description,
+    .section7 .container7 .items .item3 .description {
+      font-size: 9px; }
+
+  .section3 .container3 .skills .row1 .skill,
+  .section3 .container3 .skills .row2 .skill {
+    margin: 64px 7px 95px 0px; }
+    .section3 .container3 .skills .row1 .skill img,
+    .section3 .container3 .skills .row2 .skill img {
+      height: 22px; }
+    .section3 .container3 .skills .row1 .skill .heading,
+    .section3 .container3 .skills .row2 .skill .heading {
+      font-size: 23px; }
+    .section3 .container3 .skills .row1 .skill .description,
+    .section3 .container3 .skills .row2 .skill .description {
+      font-size: 9px;
+      line-height: 18px;
+      padding: 0px 42px; }
+    .section3 .container3 .skills .row1 .skill::before,
+    .section3 .container3 .skills .row2 .skill::before {
+      width: 180px;
+      left: -91px;
+      top: 120px; }
+    .section3 .container3 .skills .row1 .skill::after,
+    .section3 .container3 .skills .row2 .skill::after {
+      width: 180px;
+      right: -92px;
+      top: 120px; }
+
+  .section4 .container4 .items .caption,
+  .section8 .container4 .items .caption {
+    font-size: 16px; }
+  .section4 .container4 .items .button,
+  .section8 .container4 .items .button {
+    width: 142px;
+    padding: 18px 30px; }
+    .section4 .container4 .items .button a,
+    .section8 .container4 .items .button a {
+      font-size: 17px; }
+
+  .overlays .image .img1 {
+    max-height: 188px; }
+
+  .section7 .container7 table tr td .heading {
+    font-size: 24px; }
+  .section7 .container7 table tr td .content {
+    font-size: 12px;
+    line-height: 24px; }
+
+  .section9 .container9 h2 {
+    font-size: 52px; }
+  .section9 .container9 .items .item img {
+    object-fit: cover;
+    height: 234px;
+    width: 298px; }
+
+  .container10 h2 {
+    font-size: 50px; }
+  .container10 .items .left textarea,
+  .container10 .items .left input {
+    display: inline-block;
+    padding: 10px 0px 10px 10px;
+    width: 549px; }
+  .container10 .items .right .description {
+    line-height: 36px; }
+  .container10 .items .right .contact a {
+    padding-top: 15px; }
+
+  .container11 .items .left img {
+    width: 489px;
+    height: 356px; }
+  .container11 .items .right .description {
+    font-size: 30px; }
+  .container11 .items .right .content {
+    line-height: 22px;
+    margin-top: 33px; }
+  .container11 .content {
+    line-height: 22px;
+    margin-top: 33px; }
+  .container11 .italic {
+    font-size: 15px;
+    line-height: 29px; }
+  .container11 .inputs input {
+    width: 476px; }
+  .container11 textarea {
+    width: 980px; }
+
+  .section5 footer .footer {
+    padding: 35px 50px 0px 50px; }
+  .section5 footer .content {
+    margin-right: 60px; } }
+
+/*# sourceMappingURL=responsive.css.map */

@@ -1,0 +1,520 @@
+@media screen and (max-width:1199px) {
+
+    .section1,
+    .section2,
+    .section3,
+    .section4,
+    .overlays {
+        min-width: 980px;
+    }
+
+
+    .section1,
+    .section6 {
+
+
+        .container {
+            h1 {
+                font-size: 70px;
+            }
+
+            .caption {
+                font-size: 46px;
+            }
+        }
+    }
+
+    .section2 .container2,
+    .section7 .container7 {
+        h2 {
+            font-size: 52px;
+        }
+
+        .items {
+
+            .item1,
+            .item2,
+            .item3 {
+                width: 23.3%;
+                margin: 0px 58px;
+
+                &::before {
+                    left: 140px;
+                }
+
+                &::after {
+                    left: 119px;
+                }
+
+
+
+
+                .description {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+
+    .section3 {
+        .container3 {
+            .skills {
+
+                .row1,
+                .row2 {
+                    .skill {
+                        margin: 64px 13px 95px 0px;
+
+                        .description {
+                            padding: 0px 42px;
+                        }
+
+                    }
+                }
+            }
+        }
+    }
+
+    .section4,
+    .section8 {
+        .container4 {
+            .items {
+                .caption {
+                    font-size: 11px;
+                    line-height: 26px;
+                    margin: 20px 0px 16px 0px;
+                }
+
+                .button {
+                    width: 169px;
+
+                    a {
+                        font-size: 17px;
+                    }
+                }
+            }
+        }
+    }
+
+    .overlays {
+        .image {
+            .img1 {
+
+
+                max-height: 231px;
+            }
+        }
+    }
+
+    .section7 {
+        .container7 {
+            table {
+                tr {
+                    td {
+                        .heading {
+                            font-size: 24px;
+                        }
+
+                        .content {
+                            font-size: 12px;
+                            line-height: 24px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .section9 {
+        .container9 {
+            h2 {
+                font-size: 52px;
+            }
+
+            .items {
+                .item {
+                    img {
+                        object-fit: cover;
+                        height: 234px;
+                        width: 298px;
+                    }
+                }
+            }
+        }
+    }
+
+    .container10 {
+        h2 {
+            font-size: 50px;
+        }
+
+        .items {
+            .left {
+
+                textarea,
+                input {
+                    display: inline-block;
+                    padding: 10px 0px 10px 10px;
+                    width: 549px;
+                }
+            }
+
+            .right {
+                .description {
+
+                    line-height: 36px;
+                }
+
+                .contact {
+                    a {
+                        padding-top: 15px;
+                    }
+                }
+            }
+        }
+    }
+
+    .container11 {
+        .items {
+            .left {
+                img {
+                    width: 489px;
+                    height: 356px;
+                }
+            }
+
+            .right {
+                .description {
+                    font-size: 30px;
+                }
+
+                .content {
+                    line-height: 22px;
+                    margin-top: 33px;
+                }
+            }
+        }
+
+        .content {
+            line-height: 22px;
+            margin-top: 33px;
+        }
+
+        .italic {
+            font-size: 15px;
+            line-height: 29px;
+        }
+
+        .inputs {
+            input {
+
+                width: 476px;
+            }
+        }
+
+        textarea {
+
+            width: 980px;
+        }
+
+
+    }
+
+
+}
+
+
+
+@media screen and (max-width:979px) {
+
+    .section1,
+    .section2,
+    .section3,
+    .section4,
+    .overlays {
+        min-width: 797px;
+    }
+
+
+    .section1,
+    .section6 {
+
+        header {
+            padding: 35px 50px 35px 55px;
+        }
+
+        .container {
+            h1 {
+                font-size: 49px;
+            }
+
+            .caption {
+                font-size: 32px;
+            }
+
+            .labels {
+
+                .label1,
+                .label2,
+                .label3 {
+                    padding: 31px 30px 39px 55px;
+
+                    .labelh {
+                        font-size: 20px;
+                        padding: 16px 0px 20px 0px;
+                    }
+
+                    .labelc {
+                        font-size: 11px;
+                        line-height: 18px;
+                        letter-spacing: 1px;
+                    }
+                }
+            }
+        }
+    }
+
+    .section2 .container2,
+    .section7 .container7 {
+        h2 {
+            font-size: 38px;
+        }
+
+        .caption {
+            font-size: 32px;
+        }
+
+        .items {
+
+            .item1,
+            .item2,
+            .item3 {
+                width: 23.3%;
+                margin: 0px 47px;
+                padding: 42px 0px 14px 0px;
+
+                &::before {
+                    left: 109px;
+                    border-width: 16px;
+                    top: -17px;
+                }
+
+                &::after {
+                    left: 93px;
+                    border-width: 16px;
+                    top: -17px;
+                }
+
+                .heading {
+                    font-size: 20px;
+                    padding-bottom: 34px;
+                }
+
+
+
+                .description {
+                    font-size: 9px;
+                }
+            }
+        }
+    }
+
+    .section3 {
+        .container3 {
+            .skills {
+
+                .row1,
+                .row2 {
+                    .skill {
+                        margin: 64px 7px 95px 0px;
+
+                        img {
+                            height: 22px;
+                        }
+
+                        .heading {
+                            font-size: 23px;
+                        }
+
+                        .description {
+                            font-size: 9px;
+                            line-height: 18px;
+                            padding: 0px 42px;
+                        }
+
+                        &::before {
+                            width: 180px;
+                            left: -91px;
+                            top: 120px;
+                        }
+
+                        &::after {
+                            width: 180px;
+                            right: -92px;
+                            top: 120px;
+                        }
+
+                    }
+                }
+            }
+        }
+    }
+
+    .section4,
+    .section8 {
+        .container4 {
+            .items {
+                .caption {
+                    font-size: 16px;
+                }
+
+                .button {
+                    width: 142px;
+                    padding: 18px 30px;
+
+                    a {
+                        font-size: 17px;
+                    }
+                }
+            }
+        }
+    }
+
+    .overlays {
+        .image {
+            .img1 {
+
+
+                max-height: 188px;
+            }
+        }
+    }
+
+    .section7 {
+        .container7 {
+            table {
+                tr {
+                    td {
+                        .heading {
+                            font-size: 24px;
+                        }
+
+                        .content {
+                            font-size: 12px;
+                            line-height: 24px;
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    .section9 {
+        .container9 {
+            h2 {
+                font-size: 52px;
+            }
+
+            .items {
+                .item {
+                    img {
+                        object-fit: cover;
+                        height: 234px;
+                        width: 298px;
+                    }
+                }
+            }
+        }
+    }
+
+    .container10 {
+        h2 {
+            font-size: 50px;
+        }
+
+        .items {
+            .left {
+
+                textarea,
+                input {
+                    display: inline-block;
+                    padding: 10px 0px 10px 10px;
+                    width: 549px;
+                }
+            }
+
+            .right {
+                .description {
+
+                    line-height: 36px;
+                }
+
+                .contact {
+                    a {
+                        padding-top: 15px;
+                    }
+                }
+            }
+        }
+    }
+
+    .container11 {
+        .items {
+            .left {
+                img {
+                    width: 489px;
+                    height: 356px;
+                }
+            }
+
+            .right {
+                .description {
+                    font-size: 30px;
+                }
+
+                .content {
+                    line-height: 22px;
+                    margin-top: 33px;
+                }
+            }
+        }
+
+        .content {
+            line-height: 22px;
+            margin-top: 33px;
+        }
+
+        .italic {
+            font-size: 15px;
+            line-height: 29px;
+        }
+
+        .inputs {
+            input {
+
+                width: 476px;
+            }
+        }
+
+        textarea {
+
+            width: 980px;
+        }
+
+
+    }
+
+    .section5 {
+        footer {
+            .footer {
+
+                padding: 35px 50px 0px 50px;
+            }
+
+            .content {
+                margin-right: 60px;
+            }
+        }
+    }
+
+}

@@ -1,0 +1,170 @@
+@mixin nav {
+
+        list-style: none;
+        color: white;
+        text-decoration: none;
+        font-family: $fontfamily1;
+}
+
+@mixin navbet {
+        &+li::before {
+                content: "~";
+                color: $white;
+        }
+}
+
+@mixin lableh {
+        &::after {
+                content: "~";
+                color: $green;
+                padding-left: 10px;
+        }
+}
+
+
+
+@mixin bhover1 {
+        &:hover {
+                transition: 1s ease-out;
+                background-color: $green ;
+
+        }
+}
+
+@mixin bhover2 {
+        &:hover {
+                transition: 1s ease-out;
+                background-color: $white ;
+        }
+}
+
+@mixin labelbr {
+        &::before {
+                position: absolute;
+                content: "";
+                border-color: #054d53 transparent transparent transparent;
+                border-width: 15px;
+                border-style: solid;
+                top: 0;
+                left: 0;
+                opacity: 1;
+        }
+
+        &::after {
+                position: absolute;
+                content: "";
+                border-color: transparent transparent $white transparent;
+                border-width: 15px;
+                border-style: solid;
+                bottom: 0;
+                left: 0;
+
+        }
+
+}
+
+
+
+@mixin labelhc {
+        .labelh {
+                font-size: 32px;
+                font-family: $fontfamily1;
+                color: $white;
+                padding: 16px 0px 30px 0px;
+                @include lableh;
+
+        }
+
+        .labelc {
+                font-size: $fontsize;
+                color: $white;
+                font-family: $fontfamily2;
+                font-weight: lighter;
+                line-height: 27px;
+        }
+}
+
+@mixin arrow {
+        &::before {
+                content: "";
+                border-color: transparent transparent transparent $green ;
+                border-width: 20px;
+                border-style: solid;
+                position: absolute;
+                top: -21px;
+                left: 159px;
+        }
+
+        &::after {
+                content: "";
+                border-color: transparent transparent transparent #ff00ff;
+                border-width: 20px;
+                border-style: solid;
+                position: absolute;
+                top: -21px;
+                left: 138px;
+        }
+}
+
+@mixin line {
+        &::before {
+                content: "";
+                width: 230px;
+                border: 1px solid #cccccc;
+                position: absolute;
+                transform: rotate(90deg);
+                left: -116px;
+                top: 140px;
+        }
+
+        &::after {
+                content: "";
+                width: 230px;
+                border: 1px solid #cccccc;
+                position: absolute;
+                transform: rotate(90deg);
+                right: -116px;
+                top: 140px;
+        }
+}
+
+@mixin heading {
+        font-size: 32px;
+        font-family: $fontfamily1;
+        font-weight: 400;
+}
+
+@mixin placeholder {
+        &::placeholder {
+                font-style: italic;
+                color: #2b2b2b2b;
+                font-family: $fontfamily2;
+        }
+}
+
+
+@mixin oc {
+        margin: 77px 110px 77px 110px;
+
+        h1 {
+                font-size: 90px;
+                color: $gray;
+                font-family: $fontfamily2;
+                font-weight: 400;
+        }
+}
+
+@mixin content {
+        font-size: $fontsize;
+        font-family: $fontfamily2;
+        line-height: 27px;
+
+}
+
+@mixin overlay {
+        &:hover {
+                .image-overlay {
+                        display: block;
+                }
+        }
+}
